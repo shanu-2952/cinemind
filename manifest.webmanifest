@@ -1,0 +1,21 @@
+{
+  "name": "CineMind",
+  "short_name": "CineMind",
+  "description": "Films, series, books, manga and anime, chosen by why you loved or hated the last one.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08070a",
+  "theme_color": "#08070a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Ask", "url": "./#ask" },
+    { "name": "Diary", "url": "./#diary" },
+    { "name": "Your year", "url": "./#year" }
+  ]
+}
